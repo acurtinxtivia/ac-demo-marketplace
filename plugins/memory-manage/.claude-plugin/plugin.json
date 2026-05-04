@@ -1,0 +1,14 @@
+{
+  "name": "memory-manage",
+  "version": "0.1.0",
+  "description": "Structured memory management system for .claude/memory/ with skills for saving, loading, and reorganizing memory files",
+  "author": {
+    "name": "Claude Code Marketplace Contributors",
+    "email": "support@claude.ai"
+  },
+  "license": "MIT",
+  "keywords": ["memory", "persistence", "knowledge", "learning", "organization"],
+  "homepage": "https://github.com/anthropics/claude-code-plugins",
+  "repository": "https://github.com/anthropics/claude-code-plugins"
+}
+

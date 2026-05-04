@@ -1,0 +1,9 @@
+{
+  "name": "session-summarize",
+  "version": "0.1.0",
+  "description": "Summarize current Claude Code session with todo state, key decisions, and blockers for resuming in fresh session",
+  "author": {
+    "name": "Alex Curtin"
+  }
+}
+

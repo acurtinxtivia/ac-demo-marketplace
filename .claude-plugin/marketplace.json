@@ -1,0 +1,30 @@
+{
+  "name": "alex-demo-marketplace",
+  "description": "Some memory management and session summarization plugins I'm working on",
+  "owner": {
+    "name": "Alex C"
+  },
+  "plugins": [
+    {
+      "name": "session-summarize",
+      "version": "0.1.0",
+      "description": "Summarize current Claude Code session with todo state, key decisions, and blockers for resuming in fresh session",
+      "source": "./plugins/session-summarize"
+    },
+    {
+      "name": "memory-manage",
+      "version": "0.1.0",
+      "description": "Structured memory management system for .claude/memory/ with skills for saving, loading, and reorganizing memory files",
+      "source": "./plugins/memory-manage"
+    },
+    {
+      "name": "example-plugin",
+      "version": "0.1.0",
+      "description": "Example plugin demonstrating best practices and structure (not for production use)",
+      "source": "./plugins/example-plugin"
+    }
+  ],
+  "marketplaceVersion": "1.0.0",
+  "lastUpdated": "2026-05-01"
+}
+

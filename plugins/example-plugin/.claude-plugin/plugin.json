@@ -1,0 +1,13 @@
+{
+  "name": "example-plugin",
+  "version": "0.1.0",
+  "description": "Example plugin demonstrating best practices and structure",
+  "author": {
+    "name": "Your Name",
+    "email": "your@email.com"
+  },
+  "license": "MIT",
+  "keywords": ["example", "template", "tutorial"],
+  "homepage": "https://github.com/anthropics/claude-code-plugins",
+  "repository": "https://github.com/anthropics/claude-code-plugins"
+}
